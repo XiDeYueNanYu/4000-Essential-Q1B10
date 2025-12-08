@@ -312,7 +312,7 @@
         width: 95%;
         max-width: 700px;
         margin: 20px auto;
-        padding-top: 150px;
+        padding-top: 30px;
         position: relative;
     }
 
@@ -408,7 +408,7 @@
 
     .letter-btn.used {
         opacity: 0.35;
-        pointer-events: none;
+        /* ĐÃ SỬA: Bỏ pointer-events: none để cho phép nhấn lại vào nút đã mờ */
     }
 
     .letter-btn-in-answer {
@@ -601,6 +601,7 @@
         // =================================================================================
         //                                      PHẦN DỮ LIỆU
         // =================================================================================
+
 const textContentData = [
             `The First Peacock：                  
 Argos lived in Ancient Greece. He was a husband and a proud father. He worked hard and did well at his job. But one thing about him wasn’t normal. He was born with 100 eyes. Having many eyes was usually a benefit to him. He had a chance to see many things.
@@ -682,6 +683,7 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
 ];const ipaArray = [
     "/ðə/", "/fɜːst/", "/ˈpiːkɒk/", "/ˈɑːɡɒs/", "/lɪvd/", "/ɪn/", "/ˈeɪnʃənt/", "/ɡriːs/", "/hiː/", "/wɒz/", "/ə/", "/ˈhʌzbənd/", "/ənd/", "/ə/", "/praʊd/", "/ˈfɑːðə/", "/hiː/", "/wɜːkt/", "/hɑːd/", "/ənd/", "/dɪd/", "/wel/", "/ət/", "/hɪz/", "/dʒɒb/", "/bʌt/", "/wʌn/", "/θɪŋ/", "/əˈbaʊt/", "/hɪm/", "/ˈwɒznt/", "/ˈnɔːml/", "/hiː/", "/wɒz/", "/bɔːn/", "/wɪð/", "/wʌnhʌndrəd/", "/aɪz/", "/ˈhævɪŋ/", "/ˈmeni/", "/aɪz/", "/wɒz/", "/ˈjuːʒuəli/", "/ə/", "/ˈbenɪfɪt/", "/tə/", "/hɪm/", "/hiː/", "/hæd/", "/ə/", "/tʃɑːns/", "/tə/", "/siː/", "/ˈmeni/", "/θɪŋz/", "/ˈɔːlsəʊ/", "/sɪns/", "/hiː/", "/hæd/", "/səʊ/", "/ˈmeni/", "/aɪz/", "/hiː/", "/wɒz/", "/ˈveri/", "/ɡʊd/", "/ət/", "/ˈɡɑːdɪŋ/", "/θɪŋz/", "/waɪl/", "/ˈsliːpɪŋ/", "/hiː/", "/ˈəʊnli/", "/ˈrestɪd/", "/ə/", "/fjuː/", "/aɪz/", "/ət/", "/ə/", "/taɪm/", "/ðə/", "/ˈʌðəz/", "/steɪd/", "/əˈweɪk/", "/hiː/", "/wɜːkt/", "/fə/", "/ˈhɪərə/", "/ə/", "/ɡreɪt/", "/ˈɡɒdes/", "/hɪz/", "/ˈpraɪməri/", "/ˈfʌŋkʃn/", "/wɒz/", "/tə/", "/ɡɑːd/", "/ə/", "/ˈspeʃl/", "/kaʊ/", "/ðə/", "/kaʊ/", "/wɒz/", "/ˈveri/", "/ɪmˈpɔːtnt/", "/tə/", "/ˈhɪərə/", "/ɪt/", "/wɒz/", "/hə/", "/ˈfeɪvərɪt/", "/pet/", "/ðə/", "/məʊst/", "/ɪˈsenʃl/", "/pɑːt/", "/əv/", "/hɪz/", "/dʒɒb/", "/wɒz/", "/tə/", "/kiːp/", "/ðə/", "/kaʊ/", "/əˈləʊn/", "/ɪt/", "/hæd/", "/tə/", "/biː/", "/kept/", "/ˈseprət/", "/frəm/", "/ɔːl/", "/ðə/", "/ˈʌðə/", "/kaʊz/", "/ənd/", "/fɑː/", "/əˈweɪ/", "/frəm/", "/ˈpiːpl/", "/ðɪs/", "/wɒz/", "/ən/", "/ˈiːzi/", "/dʒɒb/", "/fə/", "/ˈɑːɡɒs/", "/ðə/", "/kaʊ/", "/dʒʌst/", "/eɪt/", "/ɡrɑːs/", "/ɔːl/", "/deɪ/", "/bʌt/", "/ðə/", "/ɡɒd/", "/zjuːs/", "/ˈwɒntɪd/", "/ðə/", "/kaʊ/", "/hiː/", "/ˈwɒntɪd/", "/tə/", "/teɪk/", "/ɪt/", "/əˈweɪ/", "/frəm/", "/ˈhɪərə/", "/hiː/", "/hæd/", "/ə/", "/plæn/", "/hiː/", "/faʊnd/", "/ə/", "/ɡreɪt/", "/ˈmjuːzɪk/", "/ˈpleɪə/", "/hiː/", "/ɑːskt/", "/ðə/", "/mæn/", "/tə/", "/pleɪ/", "/ə/", "/ˈbjuːtɪfl/", "/sɒŋ/", "/fə/", "/ˈɑːɡɒs/", "/zjuːs/", "/wɒz/", "/ˈsɜːtn/", "/ˈɑːɡɒs/", "/wʊd/", "/ɡəʊ/", "/tə/", "/sliːp/", "/ðə/", "/sɒŋ/", "/hæd/", "/ən/", "/ɪˈmiːdiət/", "/ɪˈfekt/", "/ˈɑːɡɒs/", "/ˈkʊdnt/", "/ˈfəʊkəs/", "/ɒn/", "/hɪz/", "/dʒɒb/", "/hiː/", "/fel/", "/əˈsliːp/", "/zjuːs/", "/sɔː/", "/ðɪs/", "/ənd/", "/hiː/", "/tʊk/", "/ðə/", "/kaʊ/", "/ˈhɪərə/", "/wɒz/", "/ˈveri/", "/ˈæŋɡri/", "/wɪð/", "/ˈɑːɡɒs/", "/ʃiː/", "/tɜːnd/", "/hɪm/", "/ˈɪntə/", "/ə/", "/ˈpiːkɒk/", "/ʃiː/", "/pʊt/", "/hɪz/", "/ˈmeni/", "/aɪz/", "/ɒn/", "/hɪz/", "/teɪl/", "/ˈɑːɡɒs/", "/wɒz/", "/ˈveri/", "/sæd/", "/zjuːs/", "/sɔː/", "/haʊ/", "/mʌtʃ/", "/ˈtrʌbl/", "/hiː/", "/hæd/", "/kɔːzd/", "/ˈɑːɡɒs/", "/hiː/", "/meɪd/", "/əˈnʌðə/", "/plæn/", "/hiː/", "/tɜːnd/", "/ˈɑːɡɒs/", "/ˈɪntə/", "/ə/", "/ɡruːp/", "/əv/", "/stɑːz/", "/hiː/", "/ˈwɒntɪd/", "/ˈɑːɡɒs/", "/tə/", "/rɪˈmeɪn/", "/ɪn/", "/ðə/", "/skaɪ/", "/fəˈrevə/", "/ˈiːvn/", "/təˈdeɪ/", "/ˈɑːɡɒz/", "/ˈɪmɪdʒ/", "/rɪˈmeɪnz/", "/ðeə/", "/əˈbʌv/", "/ðə/", "/saɪt/", "/weə/", "/ɔːl/", "/hɪz/", "/ˈprɒbləmz/", "/bɪˈɡæn/", "/wiː/", "/kæn/", "/stɪl/", "/siː/", "/hɪm/", "/ɪn/", "/ðə/", "/naɪt/", "/skaɪ/"
 ];
+
         // TẠO MẢNG TỪ VỰNG MỚI: Bao gồm tất cả các từ và từ lặp lại
         const uniqueVocab = englishWordsArray.map(word => word.replace(/’/g, "'").toLowerCase());
 
@@ -740,8 +742,14 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
         
         let currentMode = 'reading'; // 'reading' or 'vocab'
         let currentVocabIndex = 0;
-        let selectedLetters = [];
+        // Cải tiến: Lưu trữ ID duy nhất của nút Pool đã được chọn
+        let selectedLetters = []; 
         let isChecking = false;
+
+        // BIẾN MỚI: Lưu trạng thái hiển thị của Audio Controls
+        let isControlsHidden = true; // Mặc định ẩn (hiển thị nút "示")
+        // BIẾN MỚI: Lưu vị trí cuộn
+        let scrollPosition = 0;
 
         // =================================================================================
         //                                      CHỨC NĂNG CHUNG
@@ -750,7 +758,6 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
         function shuffleArray(a) {
             const arr = [...a];
             for (let i = arr.length - 1; i > 0; i--) {
-                // ĐÃ SỬA LỖI: Sử dụng Math.random()
                 const j = Math.floor(Math.random() * (i + 1)); 
                 [arr[i], arr[j]] = [arr[j], arr[i]];
             }
@@ -763,6 +770,19 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
             textContent.style.paddingTop = `${verticalPadding}px`;
             textContent.style.paddingBottom = `${verticalPadding}px`;
         }
+        
+        // HÀM MỚI: Cập nhật hiển thị Audio Controls dựa trên biến trạng thái
+        function updateAudioControlsDisplay() {
+            if (isControlsHidden) {
+                floatingControls.style.display = 'none';
+                showControlsButton.style.display = 'flex';
+                toggleControlsButton.textContent = '藏'; // Giữ nguyên chữ
+            } else {
+                floatingControls.style.display = 'block';
+                showControlsButton.style.display = 'none';
+                toggleControlsButton.textContent = '示'; // Giữ nguyên chữ
+            }
+        }
 
         function switchMode(mode) {
             currentMode = mode;
@@ -770,19 +790,21 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
                 readingModeDiv.style.display = 'flex';
                 vocabModeDiv.style.display = 'none';
                 
-                // Hiển thị hoặc ẩn controls dựa trên trạng thái cuối cùng
-                if (floatingControls.style.display !== 'none' || showControlsButton.style.display === 'flex') {
-                    showControlsButton.style.display = 'flex'; // Mặc định ở chế độ thu gọn nếu chưa ẩn
-                }
-                if (showControlsButton.style.display === 'flex') {
-                    floatingControls.style.display = 'none';
-                } else {
-                    floatingControls.style.display = 'block';
-                }
+                // 1. Khôi phục trạng thái Audio Controls
+                updateAudioControlsDisplay(); 
+                
+                // 2. Khôi phục vị trí cuộn
+                setTimeout(() => {
+                    window.scrollTo(0, scrollPosition);
+                }, 0); 
 
                 contentModeBtn.classList.add('active-mode');
                 vocabModeBtn.classList.remove('active-mode');
             } else if (mode === 'vocab') {
+                
+                // 3. Lưu vị trí cuộn hiện tại trước khi ẩn nội dung
+                scrollPosition = window.scrollY; 
+                
                 readingModeDiv.style.display = 'none';
                 vocabModeDiv.style.display = 'block';
                 
@@ -795,9 +817,20 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
                 
                 // Khởi tạo chế độ luyện từ
                 initializeVocabMode();
+                
+                contentModeBtn.classList.remove('active-mode');
+                vocabModeBtn.classList.add('active-mode');
             }
         }
         
+        // Thêm event listener để lưu vị trí cuộn khi người dùng cuộn (chỉ trong Reading Mode)
+        window.addEventListener('scroll', () => {
+            if (currentMode === 'reading') {
+                scrollPosition = window.scrollY;
+            }
+        });
+
+
         // =================================================================================
         //                                      PHẦN READING MODE (Nội dung)
         // =================================================================================
@@ -855,8 +888,7 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
             while (i < text.length) {
                 let matched = false;
                 
-                <!-- const wordRegex = /^(\w+['’]\w+|\w+)([.,!?;:"'’]?)(\s*)/i;  -->
-                                const wordRegex = /^([\w'’-]+)([.,!?;:"\)]?)(\s*)/i;
+                const wordRegex = /^([\w'’-]+)([.,!?;:"\)]?)(\s*)/i;
                 const wordMatch = text.slice(i).match(wordRegex);
                     
                 if (wordMatch) {
@@ -1024,18 +1056,18 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
             forward5sButton.disabled = false;
         };
         
-        // --- LOGIC NÚT THU GỌN/HIỂN THỊ MỚI ---
+        // --- LOGIC NÚT THU GỌN/HIỂN THỊ CÓ LƯU TRẠNG THÁI ---
 
         // Nút '藏' (Thu gọn)
         toggleControlsButton.onclick = () => {
-            floatingControls.style.display = 'none';
-            showControlsButton.style.display = 'flex'; // Hiển thị nút "示"
+            isControlsHidden = true;
+            updateAudioControlsDisplay();
         };
 
         // Nút '示' (Hiển thị đầy đủ)
         showControlsButton.onclick = () => {
-            floatingControls.style.display = 'block';
-            showControlsButton.style.display = 'none'; // Ẩn nút "示"
+            isControlsHidden = false;
+            updateAudioControlsDisplay();
         };
 
 
@@ -1073,25 +1105,53 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
             renderSelectedLetters();
         }
 
+        // Cải tiến: Thêm ID duy nhất và logic hủy chọn khi click lại vào Pool
         function renderLetterPool(letters) {
             letterPoolDiv.innerHTML = '';
-            letters.forEach(letter => {
+            letters.forEach((letter, index) => {
                 const btn = document.createElement('div');
                 btn.className = 'letter-btn';
                 btn.textContent = letter;
-                btn.onclick = () => selectLetter(letter, btn);
+                // Thêm ID duy nhất để theo dõi, kể cả với ký tự trùng lặp
+                btn.dataset.poolId = `pool-${index}`;
+                
+                btn.onclick = () => {
+                    // YÊU CẦU: Nhấn vào nút đã mờ trong pool để hủy chọn
+                    if (btn.classList.contains('used')) {
+                        removeLetterFromPool(btn.dataset.poolId);
+                    } else {
+                        // Chọn ký tự mới
+                        selectLetter(letter, btn);
+                    }
+                };
                 letterPoolDiv.appendChild(btn);
             });
         }
 
+        // Cải tiến: Lưu ID của nút Pool đã dùng
+        function selectLetter(letter, btn) {
+            // Chỉ thêm nếu nút chưa được đánh dấu là 'used' (mặc dù đã bỏ pointer-events: none, ta vẫn cần kiểm tra)
+            if (btn.classList.contains('used')) return; 
+
+            selectedLetters.push({ 
+                letter: letter, 
+                poolId: btn.dataset.poolId // LƯU ID DUY NHẤT
+            });
+            btn.classList.add('used');
+            renderSelectedLetters();
+            selectedLettersDiv.classList.remove('correct', 'wrong');
+        }
+
+        // Cải tiến: Nút Answer gọi hàm hủy chọn bằng Index
         function renderSelectedLetters() {
             selectedLettersDiv.innerHTML = '';
             selectedLetters.forEach((item, index) => {
                 const btn = document.createElement('div');
                 btn.className = 'letter-btn letter-btn-in-answer';
                 btn.textContent = item.letter;
-                // Truyền index để xóa đúng phần tử
-                btn.onclick = () => removeLetter(index, item.originalBtnText); 
+                // Answer button click: call removeLetterByIndex with the index
+                // YÊU CẦU: Cho phép hủy bất cứ ký tự nào trong phần trả lời
+                btn.onclick = () => removeLetterByIndex(index); 
                 selectedLettersDiv.appendChild(btn);
             });
             
@@ -1101,29 +1161,38 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
             }
         }
         
-        function selectLetter(letter, btn) {
-            selectedLetters.push({ letter: letter, originalBtnText: btn.textContent });
-            btn.classList.add('used');
-            renderSelectedLetters();
-            selectedLettersDiv.classList.remove('correct', 'wrong');
-        }
-
-        function removeLetter(index, originalText) {
-            // Lấy ký tự đang bị xóa
+        // HÀM MỚI: Hủy chọn từ Answer Box (index)
+        function removeLetterByIndex(index) {
+            // 1. Lấy object bị xóa và xóa khỏi mảng
             const removedItem = selectedLetters.splice(index, 1)[0]; 
             
-            // Tìm nút TƯƠNG ỨNG đầu tiên trong pool đang bị 'used' và kích hoạt lại
-            const allBtns = Array.from(letterPoolDiv.children);
-            const firstUsedBtn = allBtns.find(b => b.textContent === removedItem.originalBtnText && b.classList.contains('used'));
+            // 2. Tìm nút gốc trong Pool bằng poolId và kích hoạt lại
+            const originalPoolBtn = document.querySelector(`#letterPool .letter-btn[data-pool-id="${removedItem.poolId}"]`);
             
-            if (firstUsedBtn) {
-                 firstUsedBtn.classList.remove('used');
+            if (originalPoolBtn) {
+                 originalPoolBtn.classList.remove('used');
             }
 
+            // 3. Render lại và reset trạng thái
             isChecking = false;
-            renderSelectedLetters();
+            renderSelectedLetters(); 
             selectedLettersDiv.classList.remove('correct', 'wrong');
         }
+
+        // HÀM MỚI: Hủy chọn từ Pool (poolId)
+        function removeLetterFromPool(poolId) {
+            // Tìm index của ký tự đầu tiên trong selectedLetters có poolId này
+            const indexToRemove = selectedLetters.findIndex(item => item.poolId === poolId);
+            
+            if (indexToRemove !== -1) {
+                // Sử dụng hàm hủy chọn đã tạo (cũng sẽ kích hoạt lại nút Pool)
+                removeLetterByIndex(indexToRemove);
+            }
+        }
+        
+        // --- LOGIC CŨ (Đã bị loại bỏ) ---
+        // function removeLetter(index, originalText) { ... }
+
 
         function checkVocabAnswer() {
             const userAnswer = selectedLetters.map(item => item.letter).join('');
@@ -1181,6 +1250,10 @@ Zeus saw how much trouble he had caused Argos. He made another plan. He turned A
         vocabModeBtn.addEventListener('click', () => switchMode('vocab'));
 
         initializeTextContent();
+        // Cập nhật: Khởi tạo trạng thái bảo lưu audio và cuộn
+        isControlsHidden = true; 
+        updateAudioControlsDisplay(); 
+        
         switchMode('reading'); // Khởi động ở chế độ "Nội dung" mặc định
     </script>
 </body>
